@@ -1,0 +1,6 @@
+@metodos_HostAddress = http://localhost:5145
+
+GET {{metodos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
